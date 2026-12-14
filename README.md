@@ -4,7 +4,9 @@
 ![Topics](https://img.shields.io/badge/topics-reverse%20engineering%20%C2%B7%20client--side%20trust%20%C2%B7%20logic%20abuse-informational)
 ![Language](https://img.shields.io/badge/JavaScript-DevTools%20console-F7DF1E?logo=javascript&logoColor=black)
 
-📄 **Artículo completo (español) · Full write-up (Spanish): [a-dark-room.md](a-dark-room.md)**
+📄 **Artículo completo · Full write-up:** [Español](a-dark-room.md) · [English](en/a-dark-room.md)
+
+📁 Parte de mi [portfolio de ciberseguridad](https://github.com/nievesnu/cybersecurity-portfolio) · Part of my [cybersecurity portfolio](https://github.com/nievesnu/cybersecurity-portfolio)
 
 [Link to a-dark-room github page](https://github.com/doublespeakgames/adarkroom/tree/main)
 

@@ -1,5 +1,8 @@
 # *A Dark Room*: un estudio técnico narrativo sobre ingeniería inversa ligera, manipulación del estado y análisis de aplicaciones web
 
+> 🇬🇧 [English version](en/a-dark-room.md)
+
+
 ## Introducción
 
 Durante mis años en la universidad, en una de mis clases más aburridas di con un juego que paliaba la lectura de diapositivas y así, jugué por primera vez a *A Dark Room*.
